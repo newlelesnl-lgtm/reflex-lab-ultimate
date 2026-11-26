@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Dados locais do jogador (recordes e preferências)
+data/
+scores.json
+settings.json
+
+# Build do executável (PyInstaller)
+build/
+dist/
+*.spec
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
